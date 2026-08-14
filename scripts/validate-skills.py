@@ -1348,14 +1348,9 @@ class ManifestDagChecker:
         manifest_path = base_path / MANIFEST_FILE
 
         if not manifest_path.exists():
-            issues.append(
-                ValidationIssue(
-                    skill="__manifest__",
-                    check=self.name,
-                    severity=Severity.ERROR,
-                    message=f"Manifest file not found: {MANIFEST_FILE}",
-                )
-            )
+            # Fork note: this fork removes the project workflow-command layer
+            # (Jira-oriented phases) in favour of the superpowers plan/execute
+            # pipeline, so no manifest exists. Absent manifest = nothing to check.
             return issues
 
         try:

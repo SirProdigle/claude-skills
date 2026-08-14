@@ -10,7 +10,7 @@ metadata:
   role: specialist
   scope: implementation
   output-format: code
-  related-skills: test-master
+  related-skills: cpp-pro, golang-pro
 ---
 
 # Rust Engineer

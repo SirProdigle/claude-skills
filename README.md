@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,25,27&height=200&section=header&text=Claude%20Skills&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=67%20Skills%20%E2%80%A2%209%20Workflows%20%E2%80%A2%20Built%20for%20Full-Stack%20Devs&descSize=20&descAlignY=55" width="100%"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,25,27&height=200&section=header&text=Claude%20Skills&fontSize=80&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=63%20Skills%20%E2%80%A2%200%20Workflows%20%E2%80%A2%20Built%20for%20Full-Stack%20Devs&descSize=20&descAlignY=55" width="100%"/>
 </p>
 
 <p align="center">
@@ -33,7 +33,7 @@ For all installation methods and first steps, see the [**Quick Start Guide**](QU
 
 ## Skills
 
-<!-- SKILL_COUNT -->67<!-- /SKILL_COUNT --> specialized skills across 12 categories covering languages, backend/frontend frameworks, infrastructure, APIs, testing, DevOps, security, data/ML, and platform specialists.
+<!-- SKILL_COUNT -->63<!-- /SKILL_COUNT --> specialized skills across 12 categories covering languages, backend/frontend frameworks, infrastructure, APIs, testing, DevOps, security, data/ML, and platform specialists.
 
 See [**Skills Guide**](SKILLS_GUIDE.md) for the full list, decision trees, and workflow combinations.
 
@@ -69,18 +69,17 @@ Surface and validate Claude's hidden assumptions about your project with `/commo
 
 ## Project Workflow
 
-The <!-- WORKFLOW_COUNT -->9<!-- /WORKFLOW_COUNT --> workflow commands manage epics from discovery through retrospectives, integrating with Jira and Confluence. See [**Workflow Commands Reference**](docs/WORKFLOW_COMMANDS.md) for the full command reference and lifecycle diagrams.
-
-> [!TIP]
-> **Setup:** Workflow commands require an Atlassian MCP server. See the [**Atlassian MCP Setup Guide**](docs/ATLASSIAN_MCP_SETUP.md).
+**Removed in this fork.** The Jira/Confluence workflow commands duplicated the
+[superpowers](https://github.com/SirProdigle/claude-superpowers) plan/execute pipeline used here. See
+[FORK.md](FORK.md) for what this fork changes and why. `docs/WORKFLOW_COMMANDS.md` is retained as
+upstream reference only — those commands no longer ship.
 
 ## Documentation
 
+- [**Fork Notes**](FORK.md) - What this fork removes, and how to merge upstream
 - [**Quick Start Guide**](QUICKSTART.md) - Installation and first steps
 - [**Skills Guide**](SKILLS_GUIDE.md) - Skill reference and decision trees
 - [**Common Ground**](docs/COMMON_GROUND.md) - Context engineering with `/common-ground`
-- [**Workflow Commands**](docs/WORKFLOW_COMMANDS.md) - Project workflow commands guide
-- [**Atlassian MCP Setup**](docs/ATLASSIAN_MCP_SETUP.md) - Atlassian MCP server setup
 - [**Local Development**](docs/local_skill_development.md) - Local skill development
 - [**Contributing**](CONTRIBUTING.md) - Contribution guidelines
 - **skills/\*/SKILL.md** - Individual skill documentation
@@ -122,4 +121,4 @@ Fullstack engineering, security engineering, compliance, and technical due dilig
 
 ---
 
-**Built for Claude Code** | **<!-- WORKFLOW_COUNT -->9<!-- /WORKFLOW_COUNT --> Workflows** | **<!-- REFERENCE_COUNT -->371<!-- /REFERENCE_COUNT --> Reference Files** | **<!-- SKILL_COUNT -->67<!-- /SKILL_COUNT --> Skills**
+**Built for Claude Code** | **<!-- WORKFLOW_COUNT -->0<!-- /WORKFLOW_COUNT --> Workflows** | **<!-- REFERENCE_COUNT -->345<!-- /REFERENCE_COUNT --> Reference Files** | **<!-- SKILL_COUNT -->63<!-- /SKILL_COUNT --> Skills**

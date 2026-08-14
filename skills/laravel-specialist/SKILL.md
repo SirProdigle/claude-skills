@@ -10,7 +10,7 @@ metadata:
   role: specialist
   scope: implementation
   output-format: code
-  related-skills: fullstack-guardian, test-master, devops-engineer, security-reviewer
+  related-skills: fullstack-guardian, devops-engineer, security-reviewer
 ---
 
 # Laravel Specialist

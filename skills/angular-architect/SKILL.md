@@ -10,7 +10,7 @@ metadata:
   role: specialist
   scope: implementation
   output-format: code
-  related-skills: typescript-pro, test-master
+  related-skills: typescript-pro
 ---
 
 # Angular Architect

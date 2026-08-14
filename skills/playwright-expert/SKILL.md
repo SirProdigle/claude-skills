@@ -10,7 +10,7 @@ metadata:
   role: specialist
   scope: testing
   output-format: code
-  related-skills: test-master, react-expert, devops-engineer
+  related-skills: react-expert, devops-engineer
 ---
 
 # Playwright Expert

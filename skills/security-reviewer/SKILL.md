@@ -11,7 +11,7 @@ metadata:
   role: specialist
   scope: review
   output-format: report
-  related-skills: secure-code-guardian, code-reviewer, devops-engineer, cloud-architect, kubernetes-specialist, api-designer, mcp-developer
+  related-skills: secure-code-guardian, devops-engineer, cloud-architect, kubernetes-specialist, api-designer, mcp-developer
 ---
 
 # Security Reviewer

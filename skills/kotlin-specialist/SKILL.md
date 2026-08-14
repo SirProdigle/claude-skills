@@ -10,7 +10,7 @@ metadata:
   role: specialist
   scope: implementation
   output-format: code
-  related-skills: test-master
+  related-skills: java-architect, spring-boot-engineer
 ---
 
 # Kotlin Specialist
