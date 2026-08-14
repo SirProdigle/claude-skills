@@ -11,14 +11,14 @@
     {
       "name": "fullstack-dev-skills",
       "source": "./",
-      "description": "63 specialized skills for full-stack development: 12 language experts (Python, TypeScript, Go, Rust, C++, Swift, Kotlin, C#, PHP, Java, SQL, JavaScript), 10 backend frameworks, 6 frontend/mobile, plus infrastructure, DevOps, security, and testing skills. Includes 0 project workflow commands for epic planning, discovery, execution, and retrospectives.",
+      "description": "63 specialized skills for full-stack development: 12 language experts (Python, TypeScript, Go, Rust, C++, Swift, Kotlin, C#, PHP, Java, SQL, JavaScript), 10 backend frameworks, 6 frontend/mobile, plus infrastructure, DevOps, security and architecture skills. Process discipline (planning, TDD, debugging, code review) is delegated to claude-superpowers.",
       "version": "0.4.16",
       "author": {
         "name": "jeffallan",
         "email": "github@jeffallan"
       },
-      "homepage": "https://github.com/jeffallan/claude-skills",
-      "repository": "https://github.com/jeffallan/claude-skills",
+      "homepage": "https://github.com/SirProdigle/claude-skills",
+      "repository": "https://github.com/SirProdigle/claude-skills",
       "license": "MIT",
       "keywords": [
         "claude-skill",
@@ -53,23 +53,13 @@
         "terraform",
         "graphql",
         "microservices",
-        "debugging",
         "monitoring",
         "architecture",
         "security",
-        "code-review",
-        "testing",
         "playwright",
         "devops",
         "sre",
-        "model-invoked",
-        "project-management",
-        "epic-planning",
-        "jira",
-        "confluence",
-        "sprint",
-        "discovery",
-        "retrospectives"
+        "model-invoked"
       ],
       "category": "development",
       "tags": [
