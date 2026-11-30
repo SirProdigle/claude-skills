@@ -1,0 +1,14 @@
+{
+  "name": "fullstack-core",
+  "version": "0.5.0",
+  "description": "Always-on core: language experts (Python, TypeScript, JavaScript, Rust, Go, C++, C#, SQL, Postgres), API/architecture/CLI design, Playwright, security review, docs, MCP, prompts, spec mining, critique (25 skills). Part of the fullstack-dev-skills fork split; see FORK.md.",
+  "author": {
+    "name": "Jeffallan"
+  },
+  "license": "MIT",
+  "commands": {
+    "common-ground": {
+      "source": "./commands/common-ground/COMMAND.md"
+    }
+  }
+}

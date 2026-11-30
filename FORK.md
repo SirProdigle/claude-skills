@@ -85,3 +85,29 @@ again — that is the entire point of this fork. Check new upstream skills for t
 HTML comment reading `adapted from obra/superpowers` in a routing table is the tell.
 
 `push` on the `upstream` remote is deliberately disabled.
+
+## Split into packs (2026-11-30)
+
+The marketplace no longer publishes the single `fullstack-dev-skills` plugin. It publishes seven packs, so
+only the generally useful quarter is in every session's skill list and the rest is enabled per project
+(by `skillpacks` in `~/projects/skill-packs`, which also detects which projects need which pack):
+
+| Plugin | Default | Skills |
+|---|---|---|
+| `fullstack-core` | on everywhere | python, typescript, javascript, rust, golang, cpp, csharp, sql, postgres, database-optimizer, playwright, api-designer, architecture-designer, cli-developer, code-documenter, devops-engineer, secure-code-guardian, security-reviewer, legacy-modernizer, mcp-developer, prompt-engineer, websocket-engineer, spec-miner, the-fool, fullstack-guardian + the `common-ground` command |
+| `fullstack-web` | per project | react, nextjs, vue, vue-js, angular, nestjs, graphql |
+| `fullstack-backend` | per project | django, django-storages-s3, fastapi, rails, laravel, php, spring-boot, java-architect, dotnet-core |
+| `fullstack-mobile` | per project | flutter, react-native, swift, kotlin |
+| `fullstack-data` | per project | pandas, spark, ml-pipeline, fine-tuning, rag-architect |
+| `fullstack-infra` | per project | kubernetes, terraform, cloud-architect, microservices, chaos, sre, monitoring |
+| `fullstack-platforms` | per project | wordpress, shopify, salesforce, atlassian-mcp, embedded-systems, game-developer |
+
+How: `packs/<plugin>/skills/<skill>` are **symlinks** into the untouched upstream `skills/` tree (and
+`packs/fullstack-core/commands/common-ground` into `commands/`). The marketplace is added from this local
+directory, so plugins load in place and the links resolve; upstream merges keep landing in `skills/` with no
+conflicts there. The root `.claude-plugin/plugin.json` is left as upstream has it but is no longer listed in
+`marketplace.json`.
+
+After an upstream merge: `marketplace.json` will conflict (keep ours). A new upstream skill needs a symlink in
+the right pack (`ln -s ../../../skills/<name> packs/<pack>/skills/<name>`); `ls skills` against
+`ls packs/*/skills` shows anything unassigned. Then `claude plugin validate .` and `skillpacks catalog`.

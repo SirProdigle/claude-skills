@@ -1,0 +1,7 @@
+{
+  "name": "fullstack-mobile",
+  "version": "0.5.0",
+  "description": "Mobile: Flutter, React Native, Swift, Kotlin (4 skills). Part of the fullstack-dev-skills fork split; see FORK.md.",
+  "author": { "name": "Jeffallan" },
+  "license": "MIT"
+}

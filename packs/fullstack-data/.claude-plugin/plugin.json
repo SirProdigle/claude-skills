@@ -1,0 +1,7 @@
+{
+  "name": "fullstack-data",
+  "version": "0.5.0",
+  "description": "Data and ML: pandas, Spark, ML pipelines, fine-tuning, RAG (5 skills). Part of the fullstack-dev-skills fork split; see FORK.md.",
+  "author": { "name": "Jeffallan" },
+  "license": "MIT"
+}

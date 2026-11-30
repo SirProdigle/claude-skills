@@ -1,0 +1,7 @@
+{
+  "name": "fullstack-platforms",
+  "version": "0.5.0",
+  "description": "Platforms and niches: WordPress, Shopify, Salesforce, Atlassian MCP, embedded systems, game development (6 skills). Part of the fullstack-dev-skills fork split; see FORK.md.",
+  "author": { "name": "Jeffallan" },
+  "license": "MIT"
+}

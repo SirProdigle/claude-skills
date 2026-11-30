@@ -1,0 +1,7 @@
+{
+  "name": "fullstack-web",
+  "version": "0.5.0",
+  "description": "Frontend/web frameworks: React, Next.js, Vue, Angular, NestJS, GraphQL (7 skills). Part of the fullstack-dev-skills fork split; see FORK.md.",
+  "author": { "name": "Jeffallan" },
+  "license": "MIT"
+}

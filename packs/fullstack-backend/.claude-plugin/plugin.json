@@ -1,0 +1,7 @@
+{
+  "name": "fullstack-backend",
+  "version": "0.5.0",
+  "description": "Backend frameworks: Django (+S3 storages), FastAPI, Rails, Laravel/PHP, Spring Boot/Java, .NET Core (9 skills). Part of the fullstack-dev-skills fork split; see FORK.md.",
+  "author": { "name": "Jeffallan" },
+  "license": "MIT"
+}

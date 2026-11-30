@@ -1,0 +1,7 @@
+{
+  "name": "fullstack-infra",
+  "version": "0.5.0",
+  "description": "Infrastructure: Kubernetes, Terraform, cloud architecture, microservices, chaos engineering, SRE, monitoring (7 skills). Part of the fullstack-dev-skills fork split; see FORK.md.",
+  "author": { "name": "Jeffallan" },
+  "license": "MIT"
+}

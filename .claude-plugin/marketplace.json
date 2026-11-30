@@ -4,74 +4,58 @@
     "name": "jeffallan"
   },
   "metadata": {
-    "description": "Comprehensive skill pack for full-stack developers covering frameworks, workflows, and security",
-    "version": "0.4.16"
+    "description": "Fork of jeffallan/claude-skills split into packs: fullstack-core on everywhere, the rest enabled per project.",
+    "version": "0.5.0"
   },
   "plugins": [
     {
-      "name": "fullstack-dev-skills",
-      "source": "./",
-      "description": "63 specialized skills for full-stack development: 12 language experts (Python, TypeScript, Go, Rust, C++, Swift, Kotlin, C#, PHP, Java, SQL, JavaScript), 10 backend frameworks, 6 frontend/mobile, plus infrastructure, DevOps, security and architecture skills. Process discipline (planning, TDD, debugging, code review) is delegated to claude-superpowers.",
-      "version": "0.4.16",
-      "author": {
-        "name": "jeffallan",
-        "email": "github@jeffallan"
-      },
-      "homepage": "https://github.com/SirProdigle/claude-skills",
-      "repository": "https://github.com/SirProdigle/claude-skills",
-      "license": "MIT",
-      "keywords": [
-        "claude-skill",
-        "claude-code",
-        "fullstack",
-        "typescript",
-        "python",
-        "go",
-        "rust",
-        "cpp",
-        "swift",
-        "kotlin",
-        "csharp",
-        "php",
-        "java",
-        "sql",
-        "dart",
-        "react",
-        "nextjs",
-        "vue",
-        "angular",
-        "react-native",
-        "flutter",
-        "nestjs",
-        "django",
-        "fastapi",
-        "spring-boot",
-        "laravel",
-        "rails",
-        "dotnet",
-        "kubernetes",
-        "terraform",
-        "graphql",
-        "microservices",
-        "monitoring",
-        "architecture",
-        "security",
-        "playwright",
-        "devops",
-        "sre",
-        "model-invoked"
-      ],
-      "category": "development",
-      "tags": [
-        "fullstack",
-        "development",
-        "frameworks",
-        "security",
-        "testing",
-        "workflows"
-      ],
-      "skills": "./skills/",
-      "commands": "./commands/"
+      "name": "fullstack-core",
+      "source": "./packs/fullstack-core",
+      "description": "Always-on core: language experts (Python, TypeScript, JavaScript, Rust, Go, C++, C#, SQL, Postgres), API/architecture/CLI design, Playwright, security review, docs, MCP, prompts, spec mining, critique (25 skills)",
+      "version": "0.5.0",
+      "license": "MIT"
+    },
+    {
+      "name": "fullstack-web",
+      "source": "./packs/fullstack-web",
+      "description": "Frontend/web frameworks: React, Next.js, Vue, Angular, NestJS, GraphQL (7 skills)",
+      "version": "0.5.0",
+      "license": "MIT"
+    },
+    {
+      "name": "fullstack-backend",
+      "source": "./packs/fullstack-backend",
+      "description": "Backend frameworks: Django (+S3 storages), FastAPI, Rails, Laravel/PHP, Spring Boot/Java, .NET Core (9 skills)",
+      "version": "0.5.0",
+      "license": "MIT"
+    },
+    {
+      "name": "fullstack-mobile",
+      "source": "./packs/fullstack-mobile",
+      "description": "Mobile: Flutter, React Native, Swift, Kotlin (4 skills)",
+      "version": "0.5.0",
+      "license": "MIT"
+    },
+    {
+      "name": "fullstack-data",
+      "source": "./packs/fullstack-data",
+      "description": "Data and ML: pandas, Spark, ML pipelines, fine-tuning, RAG (5 skills)",
+      "version": "0.5.0",
+      "license": "MIT"
+    },
+    {
+      "name": "fullstack-infra",
+      "source": "./packs/fullstack-infra",
+      "description": "Infrastructure: Kubernetes, Terraform, cloud architecture, microservices, chaos engineering, SRE, monitoring (7 skills)",
+      "version": "0.5.0",
+      "license": "MIT"
+    },
+    {
+      "name": "fullstack-platforms",
+      "source": "./packs/fullstack-platforms",
+      "description": "Platforms and niches: WordPress, Shopify, Salesforce, Atlassian MCP, embedded systems, game development (6 skills)",
+      "version": "0.5.0",
+      "license": "MIT"
     }
   ]
 }
